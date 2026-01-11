@@ -288,7 +288,7 @@ $i18n = [
     "rename_payment_method" => "Reanomenar mètode de pagament",
     "payment_renamed" => "Mètode de pagament reanomenat",
     "payment_not_renamed" => "Error al reanomenar el mètode de pagament",
-    "test" => "Probar",
+    "test" => "Provar",
     "add" => "Afegir",
     "save" => "Desar",
     "reset" => "Restablir",
@@ -430,3 +430,4 @@ $i18n = [
 
 
 ?>
+
